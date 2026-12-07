@@ -1,9 +1,9 @@
 {
-  "version_code": 30,
-  "version_name": "1.1.19",
+  "version_code": 1,
+  "version_name": "1.0.0",
   "model": "HG680P",
-  "changelog": "- Rilis base independen GoldenBox TV OS 9 FiberHome HG680P (RAM 2 GB)\n- WiFi RTL8189FTV stabil, LED HG680P (GPIO 474/475), thermal control hemat suhu\n- Server aktivasi & portal admin terpisah 100% dari B860H V1/V2",
-  "zip_url": "https://raw.githubusercontent.com/zulhamdani25oktober1992-prog/goldenbox-hg680p-ota/refs/heads/main/goldenbox_update.zip",
-  "sha256": "62d1f7f1d1a5517a3b1c29b8093df7d04c8746b6adbb0216c44207259b7a5494",
+  "changelog": "Base awal GoldenBox TV OS 9 FiberHome HG680P v1.0.0 (belum ada update OTA).",
+  "zip_url": "",
+  "sha256": "",
   "reboot": false
 }
