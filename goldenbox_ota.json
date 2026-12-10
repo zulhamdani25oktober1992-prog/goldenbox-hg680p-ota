@@ -1,9 +1,9 @@
 {
-  "version_code": 1,
-  "version_name": "1.0.0",
+  "version_code": 2,
+  "version_name": "2.0.1",
   "model": "HG680P",
-  "changelog": "Base awal GoldenBox TV OS 9 FiberHome HG680P v1.0.0 (belum ada update OTA).",
-  "zip_url": "",
-  "sha256": "",
-  "reboot": false
+  "changelog": "v2.0.1: Perbaikan Universal Wi-Fi (aman semua revisi chip HG680P & Reset Pabrik), fix remote volume hold sinkron, dan hapus paksa SmartTube 720p.",
+  "zip_url": "https://github.com/zulhamdani25oktober1992-prog/goldenbox-hg680p-ota/releases/download/ota-v2.0.1/goldenbox_hg680p_ota_v2.0.1.zip",
+  "sha256": "de39b8ba1759a48e46431212c01869e052f90e03cc09e36f6e56d08b3a6dad5f",
+  "reboot": true
 }
