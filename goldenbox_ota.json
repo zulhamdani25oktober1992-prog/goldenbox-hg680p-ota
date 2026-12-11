@@ -1,9 +1,9 @@
 {
-    "version_code":  6,
-    "version_name":  "2.0.4",
+    "version_code":  7,
+    "version_name":  "2.0.5",
     "model":  "HG680P",
-    "changelog":  "Menu baru Diagnosa Kerusakan \u0026 Auto-Repair Wi-Fi (deteksi semua chip SDIO/USB + log error) + Perbaikan Wi-Fi permanen \u0026 Keyboard Gold Next/Enter Terang.",
-    "zip_url":  "https://github.com/zulhamdani25oktober1992-prog/goldenbox-hg680p-ota/releases/download/ota-v2.0.4/goldenbox_hg680p_ota_v2.0.4.zip",
-    "sha256":  "b6944079995b8b62055637f45afc2f04e0e5d4909b412991af26c90ca4b48821",
+    "changelog":  "Build 7: Pastikan menu Diagnosa Kerusakan \u0026 Auto-Repair Wi-Fi terpasang utuh + Perbaikan Wi-Fi permanen \u0026 Keyboard Gold Next/Enter Terang.",
+    "zip_url":  "https://github.com/zulhamdani25oktober1992-prog/goldenbox-hg680p-ota/releases/download/ota-v2.0.5/goldenbox_hg680p_ota_v2.0.5.zip",
+    "sha256":  "b1b7aee3ae5280f155a423d6aae6e8909d18e4ad45edd6106df2e4b8d49c7a25",
     "reboot":  true
 }
