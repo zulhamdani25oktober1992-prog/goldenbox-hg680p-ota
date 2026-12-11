@@ -1,9 +1,9 @@
 {
-    "version_code":  8,
-    "version_name":  "2.0.6",
-    "model":  "HG680P",
-    "changelog":  "Build 8: Wi-Fi 100% kebal Reset Pabrik (auto-detect China \u0026 Indonesia di /system/bin/) + Keyboard Emas Terang (#FFFFD700).",
-    "zip_url":  "https://github.com/zulhamdani25oktober1992-prog/goldenbox-hg680p-ota/releases/download/ota-v2.0.6/goldenbox_hg680p_ota_v2.0.6.zip",
-    "sha256":  "ff577b61d45903de34d0c0cb76a6931f5be5e6ea2d65396a43f0af41c9430010",
-    "reboot":  true
+    "version_code": 9,
+    "version_name": "2.0.7",
+    "model": "HG680P",
+    "changelog": "Build 9 (v2.0.7): Perbaikan permanen Wi-Fi (auto-detect chip China & Indonesia + reset izin socket tiap boot), Power Menu instan tidak sleep, Volume Hold halus, Play Store rapi, default Thermal 1.5 GHz, dan suara petir Cuaca Beranda.",
+    "zip_url": "https://github.com/zulhamdani25oktober1992-prog/goldenbox-hg680p-ota/releases/download/ota-v2.0.7/goldenbox_hg680p_ota_v2.0.7.zip",
+    "sha256": "c5ebc953970e50a3dd3685e38e1c186b639dc5d34027abb3588c43003ead9bd1",
+    "reboot": true
 }
