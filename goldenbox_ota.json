@@ -1,9 +1,9 @@
 {
-  "version_code": 4,
-  "version_name": "2.0.2",
-  "model": "HG680P",
-  "changelog": "Perbaikan Wi-Fi RTL8189FTV/RTL8188FTV (China & Indonesia) + Keyboard Gold Next/Enter Terang (#FFFFD700) + PIN Mode Teknisi + Anti-Dump.",
-  "zip_url": "https://github.com/zulhamdani25oktober1992-prog/goldenbox-hg680p-ota/releases/download/ota-v2.0.2/goldenbox_hg680p_ota_v2.0.2.zip",
-  "sha256": "2c0359bccd0ba440242060f41870ce5aef7cb478069a42d8fba3cc283d0c366d",
-  "reboot": true
+    "version_code":  5,
+    "version_name":  "2.0.3",
+    "model":  "HG680P",
+    "changelog":  "Perbaikan permanen Wi-Fi China \u0026 Indonesia (wid_fp + wifi_module + service gb_wid) \u0026 Keyboard Gold Next/Enter Terang (#FFFFD700).",
+    "zip_url":  "https://github.com/zulhamdani25oktober1992-prog/goldenbox-hg680p-ota/releases/download/ota-v2.0.3/goldenbox_hg680p_ota_v2.0.3.zip",
+    "sha256":  "f67010c33301d4634b0529b05e51425299a71a98a82dad0d62ef376ae20d2928",
+    "reboot":  true
 }
