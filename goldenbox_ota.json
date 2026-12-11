@@ -2,8 +2,8 @@
   "version_code": 4,
   "version_name": "2.0.2",
   "model": "HG680P",
-  "changelog": "Update v2.0.2: Keyboard Gold support Mouse USB (LeanKey), Keamanan Anti-ADB & Anti-Terminal + PIN Teknisi, Volume Hold presisi, & peningkatan stabilitas.",
+  "changelog": "Perbaikan Wi-Fi RTL8189FTV/RTL8188FTV (China & Indonesia) + Keyboard Gold Next/Enter Terang (#FFFFD700) + PIN Mode Teknisi + Anti-Dump.",
   "zip_url": "https://github.com/zulhamdani25oktober1992-prog/goldenbox-hg680p-ota/releases/download/ota-v2.0.2/goldenbox_hg680p_ota_v2.0.2.zip",
-  "sha256": "17a4dd5a0000102c88ad6c958104c3669e3c309092f726e37a01a9b90efa05e6",
+  "sha256": "2c0359bccd0ba440242060f41870ce5aef7cb478069a42d8fba3cc283d0c366d",
   "reboot": true
 }
