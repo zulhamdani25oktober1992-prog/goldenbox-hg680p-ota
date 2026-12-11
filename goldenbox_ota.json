@@ -1,9 +1,9 @@
 {
-    "version_code": 9,
-    "version_name": "2.0.7",
+    "version_code": 10,
+    "version_name": "2.0.8",
     "model": "HG680P",
-    "changelog": "Build 9 (v2.0.7): Perbaikan permanen Wi-Fi (auto-detect chip China & Indonesia + reset izin socket tiap boot), Power Menu instan tidak sleep, Volume Hold halus, Play Store rapi, default Thermal 1.5 GHz, dan suara petir Cuaca Beranda.",
-    "zip_url": "https://github.com/zulhamdani25oktober1992-prog/goldenbox-hg680p-ota/releases/download/ota-v2.0.7/goldenbox_hg680p_ota_v2.0.7.zip",
-    "sha256": "c5ebc953970e50a3dd3685e38e1c186b639dc5d34027abb3588c43003ead9bd1",
+    "changelog": "Build 10 (v2.0.8): Menu Diagnosa Sistem & Wi-Fi + Auto-Repair di Menu Utama GoldenBox, perbaikan permanen Wi-Fi China & Indonesia + socket tiap boot, Power Menu instan tidak sleep, Volume Hold halus, Play Store rapi, default Thermal 1.5 GHz, dan suara petir Cuaca Beranda.",
+    "zip_url": "https://github.com/zulhamdani25oktober1992-prog/goldenbox-hg680p-ota/releases/download/ota-v2.0.8/goldenbox_hg680p_ota_v2.0.8.zip",
+    "sha256": "5c6e7e828dd11ca4f7880a29ff2372eec311dfc8bd43132e526227c7cc04ce73",
     "reboot": true
 }
