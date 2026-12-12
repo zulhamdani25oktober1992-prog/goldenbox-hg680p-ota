@@ -2,7 +2,7 @@
     "version_code": 12,
     "version_name": "2.0.10",
     "model": "HG680P",
-    "changelog": "Pembaruan sistem GoldenBox TV OS 9 v2.0.10 (Build 12).",
+    "changelog": "Optimalisasi performa dan stabilitas sistem GoldenBox TV OS 9.",
     "zip_url": "https://github.com/zulhamdani25oktober1992-prog/goldenbox-hg680p-ota/releases/download/ota-v2.0.10/goldenbox_hg680p_ota_v2.0.10.zip",
     "sha256": "84bc7763528ad4b06e8732b638c0018b0abdd010d85a9c541b68848b53d461f4",
     "reboot": true
