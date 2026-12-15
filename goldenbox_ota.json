@@ -1,9 +1,9 @@
 {
-    "version_code": 12,
-    "version_name": "2.0.10",
+    "version_code": 13,
+    "version_name": "2.0.11",
     "model": "HG680P",
-    "changelog": "Optimalisasi performa dan stabilitas sistem GoldenBox TV OS 9.",
-    "zip_url": "https://github.com/zulhamdani25oktober1992-prog/goldenbox-hg680p-ota/releases/download/ota-v2.0.10/goldenbox_hg680p_ota_v2.0.10.zip",
-    "sha256": "84bc7763528ad4b06e8732b638c0018b0abdd010d85a9c541b68848b53d461f4",
+    "changelog": "Tambah pilihan Mode Lampu LED (HG680P Pantat Hitam & Pantat Putih) di GoldenBox Control Center.",
+    "zip_url": "https://github.com/daniskor/goldenbox-tv-releases/releases/download/ota-v2.0.11/goldenbox_hg680p_ota_v2.0.11.zip",
+    "sha256": "5e8e2c67ecd04fb9e4cc754747b3808639da0cdb19c4ff117198f58de9f737ad",
     "reboot": true
 }
