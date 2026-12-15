@@ -1,9 +1,9 @@
 {
-    "version_code": 13,
-    "version_name": "2.0.11",
+    "version_code": 14,
+    "version_name": "2.0.12",
     "model": "HG680P",
-    "changelog": "Tambah pilihan Mode Lampu LED (HG680P Pantat Hitam & Pantat Putih) di GoldenBox Control Center.",
-    "zip_url": "https://github.com/daniskor/goldenbox-tv-releases/releases/download/ota-v2.0.11/goldenbox_hg680p_ota_v2.0.11.zip",
-    "sha256": "5e8e2c67ecd04fb9e4cc754747b3808639da0cdb19c4ff117198f58de9f737ad",
+    "changelog": "Tambah fitur Scan Pin Lampu LED Otomatis untuk HG680P Pantat Putih di GoldenBox Control Center.",
+    "zip_url": "https://github.com/daniskor/goldenbox-tv-releases/releases/download/ota-v2.0.12/goldenbox_hg680p_ota_v2.0.12.zip",
+    "sha256": "2f6d3505dd559ae9719d16a64e2fcd1987b6ac6f602f5d07d8fb0a907a3fa4d9",
     "reboot": true
 }
