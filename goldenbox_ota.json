@@ -1,9 +1,9 @@
 {
-    "version_code": 12,
-    "version_name": "2.0.10",
+    "version_code": 13,
+    "version_name": "2.0.11",
     "model": "HG680P",
-    "changelog": "Optimalisasi performa dan stabilitas sistem GoldenBox TV OS 9.",
-    "zip_url": "https://github.com/zulhamdani25oktober1992-prog/goldenbox-hg680p-ota/releases/download/ota-v2.0.10/goldenbox_hg680p_ota_v2.0.10.zip",
-    "sha256": "84bc7763528ad4b06e8732b638c0018b0abdd010d85a9c541b68848b53d461f4",
+    "changelog": "SmartTube dipindah ke aplikasi biasa (bisa di-uninstall) + Auto-Update SmartTube otomatis ke versi terbaru.",
+    "zip_url": "https://github.com/daniskor/goldenbox-tv-releases/releases/download/ota-v2.0.11/goldenbox_hg680p_ota_v2.0.11.zip",
+    "sha256": "394117ef717fe5c20b53f89b2567c28e11db5e0f27a0dabffd0f289b01cb4149",
     "reboot": true
 }
