@@ -1,9 +1,9 @@
 {
-    "version_code": 13,
-    "version_name": "2.0.11",
+    "version_code": 14,
+    "version_name": "2.0.12",
     "model": "HG680P",
-    "changelog": "SmartTube dipindah ke aplikasi biasa (bisa di-uninstall) + Auto-Update SmartTube otomatis ke versi terbaru.",
-    "zip_url": "https://github.com/daniskor/goldenbox-tv-releases/releases/download/ota-v2.0.11/goldenbox_hg680p_ota_v2.0.11.zip",
-    "sha256": "394117ef717fe5c20b53f89b2567c28e11db5e0f27a0dabffd0f289b01cb4149",
+    "changelog": "Perbaikan Remote Netflix (auto-aktif), Volume Hold cepat & halus, Dual-Domain goldenboxtv.my.id (tembus XL Home), & Auto-Sync Jam HTTP.",
+    "zip_url": "https://github.com/zulhamdani25oktober1992-prog/goldenbox-hg680p-ota/releases/download/ota-v2.0.12/goldenbox_hg680p_ota_v2.0.12.zip",
+    "sha256": "08cdbe05fd72410385f99d114388b0ce90a2c853afd494b43b41d7a9ada77a3b",
     "reboot": true
 }
