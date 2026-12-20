@@ -1,9 +1,9 @@
 {
-  "version_code": 16,
-  "version_name": "2.0.14",
+  "version_code": 14,
+  "version_name": "2.0.12",
   "model": "HG680P",
   "changelog": "Perbaikan bug, peningkatan stabilitas sistem, dan optimasi performa.",
-  "zip_url": "https://github.com/zulhamdani25oktober1992-prog/goldenbox-hg680p-ota/releases/download/ota-v2.0.14/goldenbox_hg680p_ota_v2.0.14.zip",
-  "sha256": "d4dec68585fa3357ca465458f047f3b241f04b5eab0e44845396d193865dbec3",
+  "zip_url": "https://github.com/zulhamdani25oktober1992-prog/goldenbox-hg680p-ota/releases/download/ota-v2.0.12/goldenbox_hg680p_ota_v2.0.12.zip",
+  "sha256": "08cdbe05fd72410385f99d114388b0ce90a2c853afd494b43b41d7a9ada77a3b",
   "reboot": true
 }
