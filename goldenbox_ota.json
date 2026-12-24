@@ -1,9 +1,9 @@
 {
-  "version_code": 18,
-  "version_name": "2.0.16",
+  "version_code": 19,
+  "version_name": "2.0.17",
   "model": "HG680P",
-  "changelog": "Perbaikan bug, peningkatan stabilitas sistem, dan optimasi performa.",
-  "zip_url": "https://github.com/zulhamdani25oktober1992-prog/goldenbox-hg680p-ota/releases/download/ota-v2.0.16/goldenbox_hg680p_ota_v2.0.16.zip",
-  "sha256": "2b05c470b90e25f59f129c8270f6e9fb393c63986ef5f3e89953ad1274d31e1f",
+  "changelog": "Channel rekomendasi video YouTube langsung di Beranda (tanpa login Google), hemat kuota server, dan peningkatan stabilitas sistem.",
+  "zip_url": "https://github.com/zulhamdani25oktober1992-prog/goldenbox-hg680p-ota/releases/download/ota-v2.0.17/goldenbox_hg680p_ota_v2.0.17.zip",
+  "sha256": "997fb019753c5a30c52b42e2a2d03ea592eb557f00d716178d0e9b1f261ae3ce",
   "reboot": true
 }
